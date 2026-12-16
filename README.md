@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Michael Sargious
 
-<!--
-**MichaelSargious/MichaelSargious** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer based in Offenbach, Germany. I build (Gen)AI systems that run in production: RAG pipelines, multi-agent LLM workflows and document processing at scale.
 
-Here are some ideas to get you started:
+### What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Production RAG: hybrid search (keyword and vector), metadata filtering, VLM reranking, evaluation on labeled test sets
+- Multi-agent LLM systems for document classification and extraction
+- Deployment and operations: Docker, Kubernetes, CI/CD with Azure DevOps, Grafana
+
+### Tech stack
+
+Python, LangChain, FAISS, vLLM, llama.cpp, PostgreSQL, MongoDB, Elastic, Docker, Kubernetes, Azure DevOps
+
+### Featured projects
+
+- [AdaptoML_UX](https://github.com/MichaelSargious/AdaptoML_UX): GUI-based AutoML toolkit for non-AI experts, published on [arXiv](https://arxiv.org/abs/2410.17469)
+- [arxiv-paper-qa-rag](https://github.com/MichaelSargious/arxiv-paper-qa-rag): RAG question answering over arXiv papers with LangChain, FAISS, OpenAI and Streamlit
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/michael-sargious)
